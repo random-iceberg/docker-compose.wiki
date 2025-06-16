@@ -21,7 +21,7 @@ revision: v1 · 16 June 2025
 
 *Capacity = **126 h** (6 members × 7 h/week × 3 weeks).*
 
-**Sprint window:** 16 June → 6 July 2025 (3 weeks)  
+**Sprint window:** 16 June → 4 July 2025 (3 weeks)  
 **Sprint introduction:** Friday, 20 June 2025
 
 ---
@@ -93,7 +93,7 @@ Deliver a **production-ready application** that:
 | **D7** | `feat/data-visualization-dashboard`    | Sameer | 8     | Charts showing prediction trends, model accuracy over time, feature importance. |
 | **D8** | `feat/backend-prediction-enhancements` | Fares  | 6     | Add prediction confidence intervals; input validation improvements; performance optimization. |
 
-### 🔐 **WEEKS 2-3: Authentication & Finalization (June 23 - July 6)**
+### 🔐 **WEEKS 2-3: Authentication & Finalization (June 23 - July 4)**
 
 #### Epic E: Authentication System
 
@@ -186,7 +186,7 @@ Deliver a **production-ready application** that:
 - JWT authentication with role-based access
 - Protected admin routes
 
-### Week 3 (June 30 - July 6): 📋 Finalization
+### Week 3 (June 30 - July 4): 📋 Finalization
 **All Team Members**
 
 **Must Complete:**
@@ -223,9 +223,9 @@ Deliver a **production-ready application** that:
 ## 9 · Sprint Ceremonies
 
 - **Daily Standups:** Mon/Wed/Fri 16:00 CEST (15 min)
-- **Sprint Introduction:** Fri 20 June 16:00 CEST (Sprint 3 kickoff)
+- **Sprint Introduction:** Wed 18 June 16:00 CEST (Sprint 3 kickoff)
 - **Mid-sprint Review:** Fri 27 June 16:00 CEST (Authentication checkpoint)
-- **Final Sprint Review:** Fri 4 July 16:00 CEST (Final demo & presentation)
+- **Final demo & presentation:** Fri 4 July 16:00 CEST (Showcase all features)
 - **Project Retrospective:** Sun 6 July 15:00 CEST (Project closure)
 
 **Merge Policy:** ≥1 peer review + green CI + linked issue + conventional commits
