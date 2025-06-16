@@ -84,14 +84,14 @@ Deliver a **production-ready application** that:
 
 | ID   | Task                                    | Owner  | Est h | Acceptance Criteria |
 |------|-----------------------------------------|--------|-------|---------------------|
-| **D1** | `refactor/frontend-component-cleanup`  | Fares  | 6     | Consolidate duplicate components; improve TypeScript types; mobile responsiveness fixes. |
+| **D1** | `refactor/frontend-component-cleanup`  | Denisa  | 6     | Consolidate duplicate components; improve TypeScript types; mobile responsiveness fixes. |
 | **D2** | `refactor/backend-error-handling`      | Fares  | 4     | Standardize error responses; improve validation messages; add request correlation IDs. |
 | **D3** | `feat/prediction-history-enhancement`  | Denisa | 5     | Enhanced history view with filtering, sorting, export functionality. |
 | **D4** | `feat/admin-dashboard-improvements`    | Denisa | 5     | Model training progress indicators; batch operations; training job queue. |
 | **D5** | `test/model-service-integration`       | Sameer | 6     | Comprehensive integration tests for model training/inference endpoints. |
 | **D6** | `feat/model-performance-metrics`       | Sameer | 6     | Display training metrics (precision, recall, F1) in admin console; model comparison tools. |
 | **D7** | `feat/data-visualization-dashboard`    | Sameer | 8     | Charts showing prediction trends, model accuracy over time, feature importance. |
-| **D8** | `chore/code-documentation`             | Lev    | 4     | Update API documentation; add inline code comments; improve README files. |
+| **D8** | `feat/backend-prediction-enhancements` | Fares  | 6     | Add prediction confidence intervals; input validation improvements; performance optimization. |
 
 ### 🔐 **WEEKS 2-3: Authentication & Finalization (June 23 - July 6)**
 
@@ -101,7 +101,7 @@ Deliver a **production-ready application** that:
 |------|-----------------------------------------|-------|-------|---------------------|
 | **E1** | `feat/user-registration-backend`      | Lev   | 6     | `/auth/signup` endpoint with email/password validation; bcrypt password hashing. |
 | **E2** | `feat/jwt-authentication-backend`     | Lev   | 6     | `/auth/login` endpoint returning JWT tokens; token verification middleware. |
-| **E3** | `feat/user-roles-rbac`                | Kazi  | 8     | User roles (admin/user); RBAC middleware protecting admin routes; database schema. |
+| **E3** | `feat/user-roles-rbac`                | Huraira  | 8     | User roles (admin/user); RBAC middleware protecting admin routes; database schema. |
 | **E4** | `feat/frontend-auth-integration`      | Kazi  | 8     | Login/signup forms; JWT token management; protected route components. |
 | **E5** | `feat/admin-route-protection`         | Huraira | 4   | Admin console requires authentication; model management restricted to admin users. |
 
@@ -110,7 +110,7 @@ Deliver a **production-ready application** that:
 | ID   | Task                                | Owner | Est h | Acceptance Criteria |
 |------|-------------------------------------|-------|-------|---------------------|
 | **F1** | `test/e2e-authentication-flow`    | Lev   | 8     | Playwright tests covering signup → login → predict → admin workflows. |
-| **F2** | `test/cross-browser-compatibility` | Lev   | 4     | Verify functionality on Chrome ≥119, Firefox ≥122, Safari ≥16.1. |
+| **F2** | `test/cross-browser-compatibility` | Kazi  | 4     | Verify functionality on Chrome ≥119, Firefox ≥122, Safari ≥16.1. |
 | **F3** | `ci/production-deployment-test`    | Lev   | 4     | CI pipeline tests full deployment on clean Ubuntu 24.04 environment. |
 
 #### Epic G: Presentation & Documentation
