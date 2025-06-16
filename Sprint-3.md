@@ -68,18 +68,18 @@ Deliver a **production-ready application** that:
 
 | ID   | Task                                    | Owner | Est h | Acceptance Criteria |
 |------|-----------------------------------------|-------|-------|---------------------|
-| **B0** | `feat/backend-accept-fare-title`      | Kazi  | 4     | Backend prediction endpoint accepts fare and title; allows missing fields for features not used by selected models. |
-| **B1** | `feat/fare-input-component`           | Kazi  | 4     | Add fare input (0-500$) to calculator form with validation. |
-| **B2** | `feat/title-input-component`          | Kazi  | 6     | Add title dropdown (Master, Miss, Mr, Mrs, Rare) to calculator. |
+| **B1** | `feat/backend-accept-fare-title`      | Kazi  | 4     | Backend prediction endpoint accepts fare and title; allows missing fields for features not used by selected models. |
+| **B2** | `feat/fare-input-component`           | Kazi  | 4     | Add fare input (0-500$) to calculator form with validation. |
+| **B3** | `feat/title-input-component`          | Kazi  | 6     | Add title dropdown (Master, Miss, Mr, Mrs, Rare) to calculator. |
 
 #### Epic C: Multi-Model Selection & Prediction [CRITICAL]
 
 | ID   | Task                                      | Owner   | Est h | Acceptance Criteria |
 |------|-------------------------------------------|---------|-------|---------------------|
-| **C0** | `fix/anonymous-model-filtering`          | Huraira | 3     | Backend `/models` endpoint returns only RF/SVM for anonymous users; all models for authenticated users. |
-| **C1** | `feat/multi-model-prediction-backend`   | Huraira | 8     | Backend accepts array of model IDs; returns prediction results for each selected model. |
-| **C2** | `feat/model-selection-ui`               | Huraira | 6     | Model selection checkboxes in calculator; enforces anonymous user restrictions in UI. |
-| **C3** | `feat/multi-model-results-display`      | Huraira | 4     | Frontend displays prediction results for each selected model in organized layout. |
+| **C1** | `fix/anonymous-model-filtering`          | Huraira | 3     | Backend `/models` endpoint returns only RF/SVM for anonymous users; all models for authenticated users. |
+| **C2** | `feat/multi-model-prediction-backend`   | Huraira | 8     | Backend accepts array of model IDs; returns prediction results for each selected model. |
+| **C3** | `feat/model-selection-ui`               | Huraira | 6     | Model selection checkboxes in calculator; enforces anonymous user restrictions in UI. |
+| **C4** | `feat/multi-model-results-display`      | Huraira | 4     | Frontend displays prediction results for each selected model in organized layout. |
 
 #### Epic D: Essential Enhancements [WEEK 1 SECONDARY]
 
