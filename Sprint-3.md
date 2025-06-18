@@ -10,16 +10,15 @@ revision: v2 · 16 June 2025
 
 ## 1 · Sprint time-box & velocity
 
-| Role                   | Member           | Allocation (hrs/3 w) |
-|------------------------|------------------|----------------------|
-| **Lead Dev / CI**      | **Lev @lm21363** | 24                   |
-| Full-stack Dev         | Denisa @dv11079  | 23                   |
-| Full-stack Dev         | Fares @fe18597   | 8                   |
-| Full-stack Dev         | Huraira @ha06705 | 43                   |
-| Full-stack Dev         | Kazi @kr09619    | 14                   |
-| Back-end & ML          | Sameer @sk20179  | 27                   |
+| Role                   | Member           | Allocation |
+|------------------------|------------------|------------|
+| **Lead Dev / CI**      | **Lev @lm21363** | 24         |
+| Full-stack Dev         | Denisa @dv11079  | 23         |
+| Full-stack Dev         | Fares @fe18597   | 8          |
+| Full-stack Dev         | Huraira @ha06705 | 43         |
+| Full-stack Dev         | Kazi @kr09619    | 14         |
+| Back-end & ML          | Sameer @sk20179  | 27         |
 
-*Capacity = **126 h** (6 members × 7 h/week × 3 weeks).*
 
 **Sprint window:** 16 June → 4 July 2025 (3 weeks)  
 **Sprint introduction:** Friday, 20 June 2025
