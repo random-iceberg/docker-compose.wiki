@@ -12,12 +12,12 @@ revision: v2 · 16 June 2025
 
 | Role                   | Member           | Allocation (hrs/3 w) |
 |------------------------|------------------|----------------------|
-| **Lead Dev / CI**      | **Lev @lm21363** | 21                   |
-| Full-stack Dev         | Denisa @dv11079  | 21                   |
-| Full-stack Dev         | Fares @fe18597   | 21                   |
-| Full-stack Dev         | Huraira @ha06705 | 21                   |
-| Full-stack Dev         | Kazi @kr09619    | 21                   |
-| Back-end & ML          | Sameer @sk20179  | 21                   |
+| **Lead Dev / CI**      | **Lev @lm21363** | 24                   |
+| Full-stack Dev         | Denisa @dv11079  | 23                   |
+| Full-stack Dev         | Fares @fe18597   | 8                   |
+| Full-stack Dev         | Huraira @ha06705 | 43                   |
+| Full-stack Dev         | Kazi @kr09619    | 14                   |
+| Back-end & ML          | Sameer @sk20179  | 27                   |
 
 *Capacity = **126 h** (6 members × 7 h/week × 3 weeks).*
 
@@ -69,8 +69,8 @@ Deliver a **production-ready application** that:
 | ID   | Task                                    | Owner | Est h | Acceptance Criteria |
 |------|-----------------------------------------|-------|-------|---------------------|
 | **B1** | `feat/backend-accept-fare-title`      | Kazi  | 4     | Backend prediction endpoint accepts fare and title; allows missing fields for features not used by selected models. |
-| **B2** | `feat/fare-input-component`           | Kazi  | 4     | Add fare input (0-500$) to calculator form with validation. |
-| **B3** | `feat/title-input-component`          | Kazi  | 6     | Add title dropdown (Master, Miss, Mr, Mrs, Rare) to calculator. |
+| **B2** | `feat/fare-input-component`           | Sameer  | 4     | Add fare input (0-500$) to calculator form with validation. |
+| **B3** | `feat/title-input-component`          | Sameer  | 6     | Add title dropdown (Master, Miss, Mr, Mrs, Rare) to calculator. |
 
 #### Epic C: Multi-Model Selection & Prediction [CRITICAL]
 
@@ -89,7 +89,7 @@ Deliver a **production-ready application** that:
 | **D2** | `refactor/backend-error-handling`      | Fares  | 4     | Standardize error responses; improve validation messages; add request correlation IDs. |
 | **D3** | `feat/per-user-prediction-history`     | Denisa | 5     | Prediction history filtered by logged-in user; anonymous users see no history. |
 | **D4** | `feat/calculator-prefill-randomize`    | Denisa | 4     | Add "Randomize" button to prefill form with example values; set sensible defaults. |
-| **D5** | `test/model-service-integration`       | Sameer | 6     | Comprehensive integration tests for model training/inference endpoints. |
+| **D5** | `test/model-service-integration`       | Kazi | 6     | Comprehensive integration tests for model training/inference endpoints. |
 | **D6** | `feat/model-data-preprocessing`        | Sameer | 6     | Ensure model service preprocessing matches original notebook exactly. |
 | **D7** | `feat/field-relevance-highlighting`    | Sameer | 5     | Calculator highlights which fields are used by selected models. |
 
