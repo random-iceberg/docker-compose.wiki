@@ -1,6 +1,6 @@
 ---
 title: Sprint 3 – Authentication & Production Release
-revision: v2 · 16 June 2025
+revision: v2.1 · 18 June 2025
 ---
 
 > **Context**  
