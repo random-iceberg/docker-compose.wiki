@@ -12,10 +12,10 @@ revision: v2.1 · 18 June 2025
 
 | Role                   | Member           | Allocation |
 |------------------------|------------------|------------|
-| **Lead Dev / CI**      | **Lev @lm21363** | 24         |
+| **Lead Dev / CI**      | **Lev @lm21363** | 30         |
 | Full-stack Dev         | Denisa @dv11079  | 23         |
 | Full-stack Dev         | Fares @fe18597   | 8          |
-| Full-stack Dev         | Huraira @ha06705 | 43         |
+| Full-stack Dev         | Huraira @ha06705 | 37         |
 | Full-stack Dev         | Kazi @kr09619    | 14         |
 | Back-end & ML          | Sameer @sk20179  | 27         |
 
@@ -99,7 +99,7 @@ Deliver a **production-ready application** that:
 | ID   | Task                                    | Owner | Est h | Acceptance Criteria |
 |------|-----------------------------------------|-------|-------|---------------------|
 | **E1** | `feat/jwt-refresh-tokens`              | Lev   | 6     | Implement refresh token endpoint; auto-refresh in frontend AuthContext. |
-| **E2** | `feat/httponly-cookie-auth`            | Huraira | 6     | Store JWT in HttpOnly cookies; update all auth flows to use secure cookies. |
+| **E2** | `feat/httponly-cookie-auth`            | Lev | 6     | Store JWT in HttpOnly cookies; update all auth flows to use secure cookies. |
 | **E3** | `feat/configurable-admin-user`         | Lev   | 4     | Backend creates admin user on startup from environment variables. |
 | **E4** | `fix/admin-route-protection`           | Huraira | 4     | Verify admin console and model management properly restricted to admin users. |
 
