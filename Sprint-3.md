@@ -13,7 +13,7 @@ revision: v2.1 · 18 June 2025
 | Role                   | Member           | Allocation |
 |------------------------|------------------|------------|
 | **Lead Dev / CI**      | **Lev @lm21363** | 30         |
-| Full-stack Dev         | Denisa @dv11079  | 23         |
+| Full-stack Dev         | Denisa @dv11079  | 15         |
 | Full-stack Dev         | Fares @fe18597   | 8          |
 | Full-stack Dev         | Huraira @ha06705 | 37         |
 | Full-stack Dev         | Kazi @kr09619    | 14         |
@@ -115,7 +115,7 @@ Deliver a **production-ready application** that:
 
 | ID   | Task                                    | Owner  | Est h | Acceptance Criteria |
 |------|-----------------------------------------|--------|-------|---------------------|
-| **G1** | `docs/presentation-slides`            | Denisa | 8     | 10-15 slides covering architecture, features, individual contributions; professional design. |
+| **G1** | `docs/presentation-slides`            | Alex | 8     | 10-15 slides covering architecture, features, individual contributions; professional design. |
 | **G2** | `docs/final-documentation-update`     | Sameer | 6     | Complete README files; deployment instructions; architecture diagrams; feature documentation. |
 | **G3** | `docs/individual-contribution-slides` | ALL    | 2×6   | Each team member creates personal contribution slide for presentation. |
 | **G4** | `docs/submission-preparation`         | Fares  | 4     | Prepare ZIP archive with all required components; verify submission checklist. |
