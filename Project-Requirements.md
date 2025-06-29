@@ -246,9 +246,9 @@ Your task is to develop a web application powered by artificial intelligence to 
 - [x] Contains a reset button for the passenger inputs
 
 **Model Selection:**
-- [ ] **Anonymous Users:** Allow selection of a single model from Random Forest or Support Vector Machines
-- [ ] **Logged In Users:** Allow selection of any combination of all available models
-- [ ] Display the prediction ("Survived" or "Did not survive") for each model
+- [x] **Anonymous Users:** Allow selection of a single model from Random Forest or Support Vector Machines
+- [x] **Logged In Users:** Allow selection of any combination of all available models
+- [x] Display the prediction ("Survived" or "Did not survive") for each model
 
 **Prediction History:**
 - [x] For Logged In Users, show a persistent history of the last 10 passengers with prediction results
@@ -256,7 +256,7 @@ Your task is to develop a web application powered by artificial intelligence to 
 #### Admin Features
 - [x] View all existing trained models and delete a model
 - [x] Select any number of features from the feature list and train a new model
-- [ ] After training, the model shall be available in the Survival Calculator's Model Selection under a name chosen by the user
+- [x] After training, the model shall be available in the Survival Calculator's Model Selection under a name chosen by the user
 
 ---
 
@@ -313,7 +313,7 @@ Your task is to develop a web application powered by artificial intelligence to 
 - [x] Prediction model service API inaccessible from outside of Docker network
 
 **Model Implementation:**
-- [ ] Provided models use exact implementation from proof-of-concept notebook (titanic-data-science-solutions.ipynb)
+- [x] Provided models use exact implementation from proof-of-concept notebook (titanic-data-science-solutions.ipynb)
 - [x] At least these base algorithms available: **Random Forest**, **Decision Tree**, **KNN**, **Support Vector Machines**, **Logistic Regression**
 - [x] Following features used for default model training: **Survived, Pclass, Sex, Age, Fare, Embarked, Title, IsAlone, Age*Class**
 - [x] For each available trained model, the name, used features, and algorithm are stored in a database table
